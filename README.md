@@ -5,7 +5,7 @@ Drag a file in. Get Markdown out. Drag Markdown in. Get a PDF out.
 No upload, no account, no watermark, no "3 free conversions remaining". It runs
 on your own laptop and your files never touch the internet.
 
-![The app window](docs/screenshot-light.png)
+![The app window](screenshot.png)
 
 ## Why this exists
 
