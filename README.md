@@ -103,7 +103,9 @@ carries on.
 ## Contributing
 
 Issues and pull requests welcome. If a file type fails to convert, open an
-issue saying which format and what the row said.
+issue saying which format and what the row said. 
+
+**Windows — not supported yet. The GUI and most conversions would work, but the installer and PDF export need porting. Contributions welcome.
 
 ## Licence
 
